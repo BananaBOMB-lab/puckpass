@@ -1,0 +1,40 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type PlayerId__650251530 = Nat;
+type PlayerStats__338810157 =
+  {
+    assists : Nat;
+    gameWinningGoals : Nat;
+    gamesPlayed : Nat;
+    goals : Nat;
+    overtimeGoals : Nat;
+    penaltyMinutes : Nat;
+    plusMinus : Int;
+    points : Nat;
+    powerPlayAssists : Nat;
+    powerPlayGoals : Nat;
+    shootingPercentage : Float;
+    shortHandedAssists : Nat;
+    shortHandedGoals : Nat;
+    shotsOnGoal : Nat
+  };
+type Player__789849039 =
+  {
+    id : PlayerId__650251530;
+    jerseyNumber : Nat;
+    name : Text;
+    position : Position__969125579;
+    stats : PlayerStats__338810157;
+    team : Text
+  };
+type Position__969125579 =
+  {#Center; #Defense; #Goalie; #LeftWing; #RightWing};
+actor {
+  stable players :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Player__789849039]];
+      var elementIndex : Nat__490723111
+    }
+};

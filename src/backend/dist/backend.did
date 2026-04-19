@@ -1,0 +1,39 @@
+type Position = 
+ variant {
+   Center;
+   Defense;
+   Goalie;
+   LeftWing;
+   RightWing;
+ };
+type PlayerStats = 
+ record {
+   assists: nat;
+   gameWinningGoals: nat;
+   gamesPlayed: nat;
+   goals: nat;
+   overtimeGoals: nat;
+   penaltyMinutes: nat;
+   plusMinus: int;
+   points: nat;
+   powerPlayAssists: nat;
+   powerPlayGoals: nat;
+   shootingPercentage: float64;
+   shortHandedAssists: nat;
+   shortHandedGoals: nat;
+   shotsOnGoal: nat;
+ };
+type PlayerId = nat;
+type Player = 
+ record {
+   id: PlayerId;
+   jerseyNumber: nat;
+   name: text;
+   position: Position;
+   stats: PlayerStats;
+   team: text;
+ };
+service : {
+  getPlayer: (id: PlayerId) -> (opt Player) query;
+  getTopScorers: () -> (vec Player) query;
+}

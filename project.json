@@ -1,0 +1,23 @@
+{
+  "overview": "PuckPass is an NHL stats hub showcasing the top 50 active scorers with a sortable, filterable leaderboard and detailed player stat cards for the 2025-26 season.",
+  "features": [
+    "Top 50 NHL scorers leaderboard ranked by points",
+    "Sort by points, goals, assists, games played",
+    "Filter by team and position",
+    "Search players by name",
+    "Player detail view with 12+ stat categories",
+    "URL-persisted sort and filter state",
+    "Mobile-responsive card/table layout",
+    "PuckPass branding header"
+  ],
+  "category": "sports",
+  "tags": [
+    "nhl",
+    "hockey",
+    "stats",
+    "leaderboard",
+    "sports",
+    "scorers"
+  ],
+  "last_updated": "2026-04-12T13:26:21.003Z"
+}
